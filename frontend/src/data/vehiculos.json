@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "marca": "Kia",
+        "modelo": "Picanto",
+        "anio": 2023,
+        "precio": 45000000,
+        "tipo": "Carro",
+        "kilometraje": 15000,
+        "descripcion": "Excelente estado, único dueño, motor 1.25L, muy económico en combustible.",
+        "imagen": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": 2,
+        "marca": "AKT",
+        "modelo": "NKD 125",
+        "anio": 2024,
+        "precio": 5400000,
+        "tipo": "Moto",
+        "kilometraje": 5000,
+        "descripcion": "Ideal para el trabajo diario, papeles al día, único dueño, freno de disco delantero.",
+        "imagen": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": 3,
+        "marca": "Nissan",
+        "modelo": "March",
+        "anio": 2021,
+        "precio": 42000000,
+        "tipo": "Carro",
+        "kilometraje": 32000,
+        "descripcion": "Versión Sense, aire acondicionado, vidrios eléctricos delanteros, motor 1.6L.",
+        "imagen": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+        "id": 4,
+        "marca": "Mazda",
+        "modelo": "2",
+        "anio": 2022,
+        "precio": 65000000,
+        "tipo": "Carro",
+        "kilometraje": 21000,
+        "descripcion": "Versión Touring, transmisión automática, cojinería en cuero, pantallas de infoentretenimiento.",
+        "imagen": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?q=80&w=600&auto=format&fit=crop"
+    }
+]
